@@ -30,25 +30,25 @@ brew install --formula dct74/tap/rename-invoice
 ### 重命名单个文件
 
 ```bash
-rename-invoice ~/Downloads/发票.pdf
+reninv ~/Downloads/发票.pdf
 ```
 
 ### 批量处理文件夹中所有发票
 
 ```bash
-rename-invoice ~/Downloads/
+reninv ~/Downloads/
 ```
 
 ### 同时处理多个路径
 
 ```bash
-rename-invoice ~/Downloads/invoice1.pdf ~/Downloads/invoice2.jpg ./发票文件夹
+reninv ~/Downloads/invoice1.pdf ~/Downloads/invoice2.jpg ./发票文件夹
 ```
 
 ### 处理带空格的路径
 
 ```bash
-rename-invoice "/Users/me/My Invoices/发票文件.pdf"
+reninv "/Users/me/My Invoices/发票文件.pdf"
 ```
 
 ### 处理示例
@@ -73,7 +73,7 @@ Downloads/
 ## 输出示例
 
 ```bash
-$ rename-invoice ~/Downloads/my_invoice.pdf
+$ reninv ~/Downloads/my_invoice.pdf
 Proceeding... ⠋
 Done! Success: 1 | Failed: 0
 ```
